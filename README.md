@@ -1,6 +1,4 @@
 <div align="center">
-  
-[deco my tree before christmas !](https://decomytree.net/t/9xLvNj)
 
 #### <img src="https://file.garden/aRliYxn-C17HIW_i/nonochann.webp" width=65> no time for hesitation ~ !
 
