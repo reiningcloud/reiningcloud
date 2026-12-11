@@ -4,7 +4,7 @@
 
 #### <img src="https://file.garden/aRliYxn-C17HIW_i/skully.webp" width=25>　you're special to me , you know ?
 
-<img src="https://file.garden/aRliYxn-C17HIW_i/thirteenytiny.png" width=300>
+<img src="https://file.garden/aRliYxn-C17HIW_i/Thirteen_20261211115831.png" width=435>
 
 #### that ' s what i like about you　♡　<img src="https://file.garden/aRliYxn-C17HIW_i/reaper.webp" width=25>
 
@@ -21,6 +21,7 @@
 ###### bff ever　[cyri](https://github.com/lesbianeus)　
 ###### mental hospital　[tissue](https://github.com/afterpain)　[fork](https://github.com/httpsfork)　[ao](https://github.com/conciliate)　[ryo](https://github.com/mavuikas)　
 ###### rock polycule　[fayne](https://github.com/reffaella)　[kuni](https://github.com/constrz)　[rae](https://github.com/THEFA1THFUL)　[meii](https://github.com/DearMeii)　+　[xy](https://github.com/Navistel)
+###### art by @bearakero on twt !
  
 </details
 
